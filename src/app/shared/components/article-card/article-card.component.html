@@ -1,6 +1,6 @@
 <article class="card">
   <a [routerLink]="['/article', article.slug]" class="card-thumb">
-    <span class="glyph">{{ figureLabel ?? article.figure }}</span>
+    <img [src]="article.imageUrl" [alt]="article.title" loading="lazy" />
   </a>
   <a [routerLink]="['/category', categorySlug]" class="tag">{{ article.category }}</a>
   <h3><a [routerLink]="['/article', article.slug]">{{ article.title }}</a></h3>

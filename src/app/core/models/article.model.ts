@@ -15,7 +15,8 @@ export interface Article {
   author: Author;
   date: string;       // ISO date
   readMins: number;
-  figure: string;      // placeholder label, e.g. "FIG. 01"
+  figure: string;
+  imageUrl: string;
   body: string[];      // paragraphs
   pullQuote?: string;
   featured?: boolean;

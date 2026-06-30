@@ -13,15 +13,14 @@
 .byline .sep{ color:var(--hairline); }
 .hero-image{
   width:100%; aspect-ratio:16/10; border-radius:2px;
-  background:linear-gradient(135deg,#1A1A1A 0%, #2D5BFF 130%);
+  background:var(--paper-dim);
   margin-bottom:22px; position:relative; overflow:hidden; display:block;
 }
-.hero-image::after{
-  content:""; position:absolute; inset:0;
-  background-image:
-    repeating-linear-gradient(90deg, rgba(255,255,255,0.045) 0 1px, transparent 1px 38px),
-    repeating-linear-gradient(0deg, rgba(255,255,255,0.045) 0 1px, transparent 1px 38px);
+.hero-image img{
+  width:100%; height:100%; object-fit:cover; display:block;
+  transition:transform .4s ease;
 }
+.hero-image:hover img{ transform:scale(1.03); }
 
 .side-stories{ display:flex; flex-direction:column; gap:28px; }
 .side-story{ padding-bottom:28px; border-bottom:1px solid var(--hairline); }

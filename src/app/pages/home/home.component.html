@@ -2,7 +2,9 @@
   <div class="wrap">
     <div class="featured-grid">
       <div class="hero-story">
-        <a [routerLink]="['/article', heroStory.slug]" class="hero-image"></a>
+        <a [routerLink]="['/article', heroStory.slug]" class="hero-image">
+          <img [src]="heroStory.imageUrl" [alt]="heroStory.title" />
+        </a>
         <a [routerLink]="['/category', categorySlugFor(heroStory.category)]" class="tag">{{ heroStory.category }}</a>
         <h1><a [routerLink]="['/article', heroStory.slug]">{{ heroStory.title }}</a></h1>
         <p class="dek">{{ heroStory.dek }}</p>

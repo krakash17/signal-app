@@ -25,6 +25,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-30',
     readMins: 8,
     figure: 'FIG. 01',
+    imageUrl: 'https://picsum.photos/seed/agentic-pipelines-replacing-dashboard/1200/750',
     body: bodyFiller('agentic pipelines'),
     pullQuote: 'A dashboard tells you something changed. An agent decides what to do about it.',
     featured: true,
@@ -38,6 +39,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-29',
     readMins: 7,
     figure: 'FIG. 02',
+    imageUrl: 'https://picsum.photos/seed/supply-chain-attacks-open-source-registries/1200/750',
     body: bodyFiller('supply-chain compromise'),
     featured: true,
   },
@@ -50,6 +52,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-28',
     readMins: 6,
     figure: 'FIG. 03',
+    imageUrl: 'https://picsum.photos/seed/vector-databases-awkward-teenage-years/1200/750',
     body: bodyFiller('vector search infrastructure'),
     featured: true,
   },
@@ -62,6 +65,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-27',
     readMins: 4,
     figure: 'FIG. 04',
+    imageUrl: 'https://picsum.photos/seed/cloud-providers-shared-eval-format/1200/750',
     body: bodyFiller('shared evaluation standards'),
   },
   {
@@ -73,6 +77,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-26',
     readMins: 5,
     figure: 'FIG. 05',
+    imageUrl: 'https://picsum.photos/seed/rag-gets-wrong-about-memory/1200/750',
     body: bodyFiller('retrieval-augmented generation'),
   },
   {
@@ -84,6 +89,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-25',
     readMins: 6,
     figure: 'FIG. 06',
+    imageUrl: 'https://picsum.photos/seed/zero-trust-what-its-actually-for/1200/750',
     body: bodyFiller('zero trust architecture'),
     pullQuote: 'Zero trust is not a product. It is an admission that the perimeter already failed.',
   },
@@ -96,6 +102,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-24',
     readMins: 7,
     figure: 'FIG. 07',
+    imageUrl: 'https://picsum.photos/seed/streaming-etl-eating-batch-pipelines/1200/750',
     body: bodyFiller('streaming ETL'),
   },
   {
@@ -107,6 +114,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-23',
     readMins: 9,
     figure: 'FIG. 08',
+    imageUrl: 'https://picsum.photos/seed/code-review-copilots-compared/1200/750',
     body: bodyFiller('code review automation'),
   },
   {
@@ -118,6 +126,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-22',
     readMins: 4,
     figure: 'FIG. 09',
+    imageUrl: 'https://picsum.photos/seed/model-disclosure-rules-converging/1200/750',
     body: bodyFiller('AI disclosure regulation'),
   },
   {
@@ -129,6 +138,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-21',
     readMins: 8,
     figure: 'FIG. 10',
+    imageUrl: 'https://picsum.photos/seed/fraud-rule-engines-event-sourcing/1200/750',
     body: bodyFiller('event-sourced fraud detection'),
     pullQuote: 'An auditable rule engine is worth more than a fast one, until the day it has to be both.',
   },
@@ -141,6 +151,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-20',
     readMins: 6,
     figure: 'FIG. 11',
+    imageUrl: 'https://picsum.photos/seed/knowledge-graphs-need-more-than-data/1200/750',
     body: bodyFiller('knowledge graphs'),
   },
   {
@@ -152,6 +163,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-19',
     readMins: 7,
     figure: 'FIG. 12',
+    imageUrl: 'https://picsum.photos/seed/data-cleaning-still-undervalued/1200/750',
     body: bodyFiller('data quality and cleaning'),
   },
   {
@@ -163,6 +175,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-18',
     readMins: 6,
     figure: 'FIG. 13',
+    imageUrl: 'https://picsum.photos/seed/cspm-explained/1200/750',
     body: bodyFiller('cloud security posture management'),
   },
   {
@@ -174,6 +187,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-17',
     readMins: 5,
     figure: 'FIG. 14',
+    imageUrl: 'https://picsum.photos/seed/ai-copilots-for-business/1200/750',
     body: bodyFiller('enterprise AI copilots'),
   },
   {
@@ -185,6 +199,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-16',
     readMins: 7,
     figure: 'FIG. 15',
+    imageUrl: 'https://picsum.photos/seed/mcp-explained/1200/750',
     body: bodyFiller('the model context protocol'),
   },
   {
@@ -196,6 +211,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-15',
     readMins: 7,
     figure: 'FIG. 16',
+    imageUrl: 'https://picsum.photos/seed/securing-agentic-mcp-integrations/1200/750',
     body: bodyFiller('agent and MCP security'),
   },
   {
@@ -207,6 +223,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-14',
     readMins: 6,
     figure: 'FIG. 17',
+    imageUrl: 'https://picsum.photos/seed/supply-chain-security-best-practices/1200/750',
     body: bodyFiller('supply chain security practices'),
   },
   {
@@ -218,6 +235,7 @@ export const ARTICLES: Article[] = [
     date: '2026-06-13',
     readMins: 6,
     figure: 'FIG. 18',
+    imageUrl: 'https://picsum.photos/seed/data-privacy-in-ai-systems/1200/750',
     body: bodyFiller('AI data privacy'),
   },
 ];
