@@ -1,0 +1,13 @@
+<article class="card">
+  <a [routerLink]="['/article', article.slug]" class="card-thumb">
+    <span class="glyph">{{ figureLabel ?? article.figure }}</span>
+  </a>
+  <a [routerLink]="['/category', categorySlug]" class="tag">{{ article.category }}</a>
+  <h3><a [routerLink]="['/article', article.slug]">{{ article.title }}</a></h3>
+  <p class="dek">{{ article.dek }}</p>
+  <div class="byline">
+    <a [routerLink]="['/author', article.author.slug]">By {{ article.author.name }}</a>
+    <span class="sep">—</span>
+    <span>{{ article.readMins }} Min Read</span>
+  </div>
+</article>

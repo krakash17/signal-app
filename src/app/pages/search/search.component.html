@@ -1,0 +1,17 @@
+<header class="page-header wrap">
+  <nav class="crumbs"><a routerLink="/">Home</a><span>/</span><span>Search</span></nav>
+  <span class="tag">Search</span>
+  <h1 *ngIf="query">Results for "{{ query }}"</h1>
+  <h1 *ngIf="!query">Search Signal</h1>
+  <p class="dek">{{ results.length }} {{ results.length === 1 ? 'result' : 'results' }} found</p>
+</header>
+
+<main class="wrap">
+  <div class="grid3" *ngIf="results.length; else noResults">
+    <app-article-card *ngFor="let a of results" [article]="a"></app-article-card>
+  </div>
+  <ng-template #noResults>
+    <p class="empty-msg" *ngIf="query">No articles matched "{{ query }}". Try a different term, or <a routerLink="/">browse all sections</a>.</p>
+    <p class="empty-msg" *ngIf="!query">Use the search button in the header to look up articles by topic, category, or author.</p>
+  </ng-template>
+</main>

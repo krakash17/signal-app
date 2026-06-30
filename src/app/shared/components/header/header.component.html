@@ -1,0 +1,41 @@
+<div class="topline">
+  <div class="wrap">
+    <span>DISPATCH NO. 0412 — JUNE 30, 2026</span>
+    <span class="topline-right">AI · DATA · SECURITY · SYSTEMS</span>
+  </div>
+</div>
+
+<header class="main">
+  <div class="wrap">
+    <a routerLink="/" class="logo"><span class="dot"></span>Signal</a>
+    <nav class="primary">
+      <ul>
+        <li *ngFor="let c of categories">
+          <a [routerLink]="['/category', c.slug]" routerLinkActive="active">{{ c.label }}</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="search-btn" (click)="toggleSearch()" aria-haspopup="dialog" [attr.aria-expanded]="searchOpen()">
+        Search ⌘K
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="search-overlay" *ngIf="searchOpen()" (click)="closeSearch()" (keydown.escape)="onEscape()">
+  <div class="search-box" (click)="$event.stopPropagation()" role="dialog" aria-label="Search articles">
+    <form (ngSubmit)="submitSearch()">
+      <input
+        id="global-search-input"
+        type="text"
+        placeholder="Search articles, topics, authors…"
+        [(ngModel)]="searchQuery"
+        name="search"
+        autocomplete="off"
+      />
+      <button type="submit" class="go-btn">Go →</button>
+    </form>
+    <p class="hint">Press <kbd>Esc</kbd> to close</p>
+  </div>
+</div>

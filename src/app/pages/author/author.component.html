@@ -1,0 +1,25 @@
+<div *ngIf="notFound" class="not-found wrap">
+  <span class="tag">404</span>
+  <h1>No such contributor.</h1>
+  <p><a routerLink="/">Return home</a>.</p>
+</div>
+
+<div *ngIf="author">
+  <header class="author-header wrap">
+    <nav class="crumbs"><a routerLink="/">Home</a><span>/</span><span>Authors</span><span>/</span><span>{{ author.name }}</span></nav>
+    <div class="avatar"></div>
+    <h1>{{ author.name }}</h1>
+    <p class="role">{{ author.role }}</p>
+    <p class="bio">{{ author.bio }}</p>
+  </header>
+
+  <main class="wrap">
+    <div class="section-head">
+      <h2>Articles by {{ author.name }}</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="grid3">
+      <app-article-card *ngFor="let a of articles" [article]="a"></app-article-card>
+    </div>
+  </main>
+</div>

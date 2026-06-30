@@ -1,0 +1,38 @@
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a routerLink="/" class="logo"><span class="dot"></span>Signal</a>
+        <p>An independent publication covering AI, data infrastructure, and security for engineers who'd rather read the source than the press release.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Sections</h5>
+        <ul>
+          <li *ngFor="let c of categories">
+            <a [routerLink]="['/category', c.slug]">{{ c.label }}</a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a routerLink="/about">About Us</a></li>
+          <li><a routerLink="/contact">Contact Us</a></li>
+          <li><a routerLink="/about">Editorial Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul>
+          <li><a routerLink="/contact">Privacy Policy</a></li>
+          <li><a routerLink="/contact">Terms &amp; Conditions</a></li>
+          <li><a routerLink="/contact">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© {{ year }} Signal. All rights reserved.</span>
+      <span>Built with care, not templates.</span>
+    </div>
+  </div>
+</footer>

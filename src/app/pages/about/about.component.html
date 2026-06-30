@@ -1,0 +1,48 @@
+<header class="page-header wrap">
+  <nav class="crumbs"><a routerLink="/">Home</a><span>/</span><span>About</span></nav>
+  <span class="tag">About</span>
+  <h1>We cover what's actually changing, not what's being announced.</h1>
+  <p class="dek">Signal is an independent publication covering artificial intelligence, data infrastructure, and security, written for the people who build these systems rather than the people marketing them.</p>
+</header>
+
+<section class="mission wrap">
+  <div class="mission-grid">
+    <div class="mission-col">
+      <h2>Why we exist</h2>
+      <p>Most technology coverage is optimized for clicks, not clarity. We started Signal because the engineers and architects actually making decisions about AI, data, and security infrastructure deserved writing that respected their time and their intelligence.</p>
+      <p>We are small on purpose. Every piece goes through someone who has either built the thing being written about or talked at length with someone who has. That is slower than syndicating a press release, and we think it is worth it.</p>
+    </div>
+    <div class="mission-col">
+      <h2>What we cover</h2>
+      <p>Applied AI systems and the infrastructure decisions behind them. Security architecture and the incidents that test it. Data pipelines, the unglamorous discipline that makes everything else possible. And the tools that are actually worth your team's time, evaluated against real codebases and real workloads, not vendor demos.</p>
+    </div>
+  </div>
+</section>
+
+<section class="values wrap">
+  <div class="section-head">
+    <h2>How we work</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="values-grid">
+    <div class="value-cell" *ngFor="let v of values">
+      <span class="num">{{ v.num }}</span>
+      <h4>{{ v.title }}</h4>
+      <p>{{ v.text }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="team wrap">
+  <div class="section-head">
+    <h2>Editorial Team</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="team-grid">
+    <a class="team-card" *ngFor="let t of team" [routerLink]="['/author', t.slug]">
+      <div class="avatar"></div>
+      <h4>{{ t.name }}</h4>
+      <p>{{ t.role }}</p>
+    </a>
+  </div>
+</section>

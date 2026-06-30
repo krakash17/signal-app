@@ -1,0 +1,53 @@
+<div *ngIf="notFound" class="not-found wrap">
+  <span class="tag">404</span>
+  <h1>This dispatch doesn't exist.</h1>
+  <p>It may have been moved or never published. <a routerLink="/">Return home</a>.</p>
+</div>
+
+<article *ngIf="article" class="article-page">
+  <header class="article-header wrap">
+    <nav class="crumbs">
+      <a routerLink="/">Home</a>
+      <span>/</span>
+      <a [routerLink]="['/category', categorySlug]">{{ article.category }}</a>
+    </nav>
+    <a [routerLink]="['/category', categorySlug]" class="tag">{{ article.category }}</a>
+    <h1>{{ article.title }}</h1>
+    <p class="dek">{{ article.dek }}</p>
+    <div class="byline">
+      <a [routerLink]="['/author', article.author.slug]">By {{ article.author.name }}</a>
+      <span class="sep">—</span>
+      <span>{{ formattedDate }}</span>
+      <span class="sep">—</span>
+      <span>{{ article.readMins }} Min Read</span>
+    </div>
+  </header>
+
+  <div class="hero-image wrap"></div>
+
+  <div class="article-body wrap">
+    <div class="body-col">
+      <p *ngFor="let para of article.body; let i = index">
+        {{ para }}
+      </p>
+      <blockquote *ngIf="article.pullQuote">{{ article.pullQuote }}</blockquote>
+    </div>
+
+    <aside class="author-card">
+      <span class="eyebrow">Written by</span>
+      <h4><a [routerLink]="['/author', article.author.slug]">{{ article.author.name }}</a></h4>
+      <p class="role">{{ article.author.role }}</p>
+      <p class="bio">{{ article.author.bio }}</p>
+    </aside>
+  </div>
+
+  <section class="related wrap">
+    <div class="section-head">
+      <h2>Related</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="grid3">
+      <app-article-card *ngFor="let r of related" [article]="r"></app-article-card>
+    </div>
+  </section>
+</article>

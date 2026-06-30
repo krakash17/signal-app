@@ -1,0 +1,71 @@
+<section class="featured">
+  <div class="wrap">
+    <div class="featured-grid">
+      <div class="hero-story">
+        <a [routerLink]="['/article', heroStory.slug]" class="hero-image"></a>
+        <a [routerLink]="['/category', categorySlugFor(heroStory.category)]" class="tag">{{ heroStory.category }}</a>
+        <h1><a [routerLink]="['/article', heroStory.slug]">{{ heroStory.title }}</a></h1>
+        <p class="dek">{{ heroStory.dek }}</p>
+        <div class="byline">
+          <a [routerLink]="['/author', heroStory.author.slug]">By {{ heroStory.author.name }}</a>
+          <span class="sep">—</span>
+          <span>{{ formatDate(heroStory.date) }}</span>
+          <span class="sep">—</span>
+          <span>{{ heroStory.readMins }} Min Read</span>
+        </div>
+      </div>
+
+      <div class="side-stories">
+        <div class="side-story" *ngFor="let s of sideStories">
+          <a [routerLink]="['/category', categorySlugFor(s.category)]" class="tag">{{ s.category }}</a>
+          <h3><a [routerLink]="['/article', s.slug]">{{ s.title }}</a></h3>
+          <p class="dek">{{ s.dek }}</p>
+          <div class="byline">
+            <a [routerLink]="['/author', s.author.slug]">By {{ s.author.name }}</a>
+            <span class="sep">—</span>
+            <span>{{ formatDate(s.date) }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="section-head">
+    <h2>Latest</h2>
+    <div class="rule"></div>
+    <a class="viewall" routerLink="/category/news">VIEW ALL →</a>
+  </div>
+
+  <div class="grid3">
+    <app-article-card *ngFor="let a of latest" [article]="a"></app-article-card>
+  </div>
+</main>
+
+<section class="newsletter">
+  <div class="wrap">
+    <div>
+      <h2>One dispatch a week. No noise.</h2>
+      <p>The stories that mattered in AI, data, and security — read by engineers, not marketers.</p>
+    </div>
+    <form class="nl-form" (ngSubmit)="false" novalidate>
+      <input type="email" placeholder="you@company.com" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<section class="categories wrap">
+  <div class="section-head" style="margin-top:0;">
+    <h2>Browse by Section</h2>
+    <div class="rule"></div>
+  </div>
+  <div class="cat-grid">
+    <a class="cat-cell" *ngFor="let c of categories; let i = index" [routerLink]="['/category', c.slug]">
+      <span class="num">{{ (i + 1) < 10 ? '0' + (i + 1) : (i + 1) }}</span>
+      <h4>{{ c.label }}</h4>
+      <p>{{ c.description }}</p>
+    </a>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+<div *ngIf="notFound" class="not-found wrap">
+  <span class="tag">404</span>
+  <h1>No such section.</h1>
+  <p><a routerLink="/">Return home</a>.</p>
+</div>
+
+<div *ngIf="!notFound" class="category-page">
+  <header class="cat-header wrap">
+    <nav class="crumbs">
+      <a routerLink="/">Home</a>
+      <span>/</span>
+      <span>{{ current.label }}</span>
+    </nav>
+    <span class="tag">{{ current.key }}</span>
+    <h1>{{ current.label }}</h1>
+    <p class="dek">{{ current.description }}</p>
+    <p class="count">{{ articles.length }} {{ articles.length === 1 ? 'article' : 'articles' }} in this section</p>
+  </header>
+
+  <section class="cat-pills wrap">
+    <a *ngFor="let c of categories" [routerLink]="['/category', c.slug]"
+       class="pill" [class.active]="c.slug === current.slug">{{ c.label }}</a>
+  </section>
+
+  <main class="wrap">
+    <div class="grid3" *ngIf="articles.length; else empty">
+      <app-article-card *ngFor="let a of articles" [article]="a"></app-article-card>
+    </div>
+    <ng-template #empty>
+      <p class="empty-msg">No articles published in this section yet.</p>
+    </ng-template>
+  </main>
+</div>
